@@ -1,5 +1,3 @@
-# Setup: next13-zustand-bulma (Installation)
-
 #### Prerequisites
 
  - [Node.js 16.8](https://nodejs.org/) or later installed
